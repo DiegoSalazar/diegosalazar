@@ -1,16 +1,16 @@
 {
   "basics": {
     "name": "Diego E. Salazar",
-    "label": "Staff / Principal Software Engineer · AI products & full-stack platforms · Former VP of Engineering",
+    "label": "Staff / Principal Software Engineer · Applied AI & LLMs · Technical Leadership · Former VP of Engineering",
     "image": "assets/images/Diego Salazar - Headshot small.jpeg",
     "email": "me@diegosalazar.co",
     "phone": "4046923919",
     "url": "https://diegosalazar.co",
-    "tagline": "I build reliable products, simplify complex systems, and help engineering teams deliver.",
+    "tagline": "I build AI products, design distributed systems, and lead engineering teams.",
     "summary": [
-      "I'm a software engineer and former VP of Engineering with approximately 20 years of experience building for the web and beyond. I work across AI products, full-stack platforms, system design, and engineering leadership, from the user interface to the infrastructure underneath it.",
-      "At Sony Music, I cut sales-matching processing from over 90 minutes to under 30, reduced team AWS costs by over 20%, and established engineering standards for a five-engineer team. At Bloomberg Law, I directed technical delivery of approximately six AI features for legal document workflows, partnering with legal experts and data scientists to evaluate their quality.",
-      "Earlier, as VP of Engineering at Kipu Health, I grew the engineering organization from 3 to 20 engineers as the company expanded to more than 1,000 treatment facilities. I still enjoy hands-on engineering: untangling coupled systems, choosing pragmatic architectures, and making the team around me faster. I also build open-source AI tooling, mentor developers, and speak English and Spanish."
+      "In 20 years of software engineering, I’ve held roles from founding engineer to VP of Engineering. I still write production code and lead architecture reviews.",
+      "At Sony Music, I built MCP servers and worked with four teams to share AI tools and workflows. At Bloomberg Law, I led the delivery of AI features that helped lawyers review and redline contracts in Word. At Kipu Health, I grew engineering from 3 to 20 people as our software reached more than 1,000 treatment facilities.",
+      "I’m especially interested in AI agents, LLM infrastructure, and developer productivity. I’m building AiSyncing, an open-source tool that lets me switch computers without losing my AI agents’ memory or configuration."
     ],
     "location": {
       "city": "New York",
@@ -70,7 +70,7 @@
       }
     ],
     "phoneDisplay": "404-692-3919",
-    "availability": "Open to Staff / Principal engineering opportunities"
+    "availability": "Open to Staff and Principal roles in NYC or remotely"
   },
   "work": [
     {
@@ -80,16 +80,16 @@
       "startDate": "April 2025",
       "endDate": "November 2026",
       "dateRange": "April 2025 – November 2026",
-      "location": "United States",
-      "summary": "Designed full-stack systems and improved data processing, cloud costs, and engineering practices for a five-engineer team.",
+      "location": "New York, NY",
+      "summary": "I built AI tools for engineers and set engineering standards for a team of five.",
       "highlights": [
-        "Re-architected sales matching for gigabyte- to terabyte-scale datasets, cutting processing time from over 90 minutes to under 30 minutes.",
-        "Reduced team AWS infrastructure costs by over 20%.",
-        "Cut average merge time from 1.5 days to 0.5 days (approximately 67%); led design reviews and established engineering standards.",
-        "Consolidated coupled codebases into monorepos and related services into transactional boundaries to enable ACID guarantees and simplify collaboration.",
-        "Designed full-stack systems using React, ECS, Lambda and Aurora; codified infrastructure in Terraform and deployed through Jenkins and GitHub Actions."
+        "Built Model Context Protocol (MCP) servers that gave frontend teams a single interface to data and services across multiple systems.",
+        "Worked with four teams to build an internal marketplace for sharing AI skills and workflows, doubling cross-team feature development.",
+        "Used Claude to consolidate 12 microservice codebases into a monorepo. Average pull request merge time fell from 1.5 days to under a day.",
+        "Cut sales matching time from over 90 minutes to under 30 and reduced team AWS costs by more than 20%.",
+        "Led design reviews and co-developed a GitHub analytics tool to measure delivery across 20 repositories."
       ],
-      "stack": "TypeScript, Python (typed, mypy), React, Bash, HTML/CSS, AWS (ECS, Lambda, Aurora MySQL/MariaDB), Terraform, Jenkins, GitHub Actions"
+      "stack": "TypeScript, Python, React, MCP, AWS ECS, Lambda, Aurora MySQL, Terraform, Jenkins, GitHub Actions"
     },
     {
       "name": "Bloomberg Law",
@@ -99,15 +99,15 @@
       "endDate": "March 2025",
       "dateRange": "October 2018 – March 2025",
       "location": "New York, New York",
-      "summary": "Directed technical delivery of AI-powered legal document features within a product engineering team of about 10, including two data scientists.",
+      "summary": "I led delivery of about six AI features for legal document analysis across the web, Microsoft Word, and Outlook, including contract review and redlining in Word.",
       "highlights": [
-        "Shipped approximately six AI features across a web file-management application and Word and Outlook add-ins for selected law firms.",
-        "Partnered with legal experts to create gold-standard datasets of hundreds of human-labeled documents, maintaining F-scores above 0.95 on ML classification and extraction tasks.",
-        "Implemented streaming and chunking for a production document corpus spanning hundreds of GB; achieved time to first token under 5 seconds and complete analysis under 10 seconds for select features.",
-        "Architected serverless applications with API Gateway, Lambda, React, Vue, CloudFront and S3; migrated Rails-rendered pages to a Vue SPA and JSON API, enabling independent frontend releases and daily deployments.",
-        "Mentored interns and interviewed approximately one engineering candidate per month throughout my tenure."
+        "Worked with legal experts and data scientists to evaluate hundreds of hand-labeled documents. We maintained F-scores above 0.95 on classification and extraction.",
+        "Implemented document chunking and streaming across hundreds of gigabytes. Select features returned the first token in under 5 seconds and completed analysis in under 10 seconds.",
+        "Built Word add-ins with React, TypeScript, Office.js, and OOXML. The serverless backend ran at about 10% of the cost of other products our team hosted on EC2.",
+        "Designed serverless applications supporting 30+ microservices. Migrated 70+ Rails pages to Vue and a JSON API, moving frontend releases from weekly to daily.",
+        "Mentored interns and interviewed engineering candidates."
       ],
-      "stack": "TypeScript, React, Vue, Node.js, Ruby on Rails, Java, Python, PostgreSQL, Redis, AWS"
+      "stack": "TypeScript, React, Office.js, Vue, Node.js, Ruby on Rails, Java, Python, PostgreSQL, Redis, API Gateway, AWS Lambda"
     },
     {
       "name": "Trilogy Education",
@@ -115,7 +115,7 @@
       "startDate": "January 2019",
       "endDate": "January 2022",
       "dateRange": "January 2019 – January 2022",
-      "summary": "Mentored web development bootcamp students alongside full-time engineering work."
+      "summary": "Mentored more than 50 web development students, helping them break down coding problems and debug their applications."
     },
     {
       "name": "Kipu Health",
@@ -125,13 +125,13 @@
       "endDate": "September 2018",
       "dateRange": "September 2013 – September 2018",
       "location": "Miami, FL",
-      "summary": "Led engineering at a healthcare SaaS company, setting technical direction and building the teams and practices that supported its growth.",
+      "summary": "As VP of Engineering and lead architect, I grew the team from 3 to 20 engineers as Kipu expanded to more than 1,000 treatment facilities.",
       "highlights": [
-        "Grew the engineering organization from 3 to 20 direct reports as the company expanded from a few dozen to over 1,000 treatment facilities.",
-        "Established dedicated DevOps, IT support and full-stack product teams; defined technical roadmaps, engineering standards, hiring and technical screening processes.",
-        "Architected a fault-tolerant asynchronous public API for hospital integrations and inter-clinic record sharing, and served as lead architect for appointment management.",
-        "Introduced automated testing and CI/CD, doubling release frequency from every two weeks to weekly.",
-        "Established remote-work policies and collaboration tooling; oversaw onboarding, code reviews and pair programming."
+        "Established three product teams and dedicated DevOps and IT teams. Set technical roadmaps, engineering standards, and hiring practices.",
+        "Designed a fault-tolerant API that exchanged more than 100,000 clinical records per minute across hospitals and clinics.",
+        "Used statistical analysis and machine learning classification to help more than 1,000 clinics track patient outcomes.",
+        "Led the design of the appointment management system.",
+        "Introduced automated testing and CI/CD, doubling release frequency from every two weeks to weekly."
       ]
     },
     {
@@ -143,20 +143,20 @@
       "dateRange": "October 2011 – August 2013",
       "location": "Miami-Fort Lauderdale Area",
       "highlights": [
-        "Built a sales platform that grew to millions of dollars in weekly sales volume.",
-        "Designed fault-tolerant service-oriented frameworks with asynchronous messaging and reliable delivery."
+        "Built a fault-tolerant sales platform that processed millions of dollars in transactions each week.",
+        "Led full-stack development of customer-facing features and internal applications. Designed asynchronous messaging for reliable delivery between services."
       ]
     },
     {
       "name": "US Self Storage Locator",
       "position": "Founding Engineer",
       "url": "https://usselfstorage.com/",
-      "startDate": "2010",
+      "startDate": "October 2010",
       "endDate": "October 2011",
-      "dateRange": "2010 – October 2011",
+      "dateRange": "October 2010 – October 2011",
       "location": "Miami-Fort Lauderdale Area",
       "highlights": [
-        "Architected and built a SaaS platform for self-storage marketing, search and bookings."
+        "Designed and built a self-storage search and booking platform that attracted its first 100 clients."
       ]
     },
     {
@@ -168,7 +168,8 @@
       "dateRange": "January 2009 – March 2011",
       "location": "Miami-Fort Lauderdale Area",
       "highlights": [
-        "Delivered business web applications and built a reusable open-source CMS."
+        "Delivered web applications for more than 25 businesses.",
+        "Built an open-source content management system with Ruby on Rails and MySQL that cut project delivery time from 3–5 months to 2–4 weeks."
       ]
     },
     {
@@ -242,7 +243,7 @@
   "projects": [
     {
       "name": "AiSyncing",
-      "summary": "Platform-agnostic open-source tooling for daily backups of AI assistant memories and configurations. Built with Bash and Swift.",
+      "summary": "I built this open-source tool to sync AI agent memory, context, and configuration across two laptops and three agent harnesses. It saves me 2 to 5 minutes each time I switch.",
       "githubUrl": "https://github.com/DiegoSalazar/AiSyncing"
     },
     {
@@ -292,14 +293,16 @@
     }
   ],
   "skills": {
-    "summary": "Experienced in AI product engineering, generative AI, LLM evaluation, and the full-stack systems and data platforms behind AI-powered products.",
+    "summary": "I build AI products and distributed systems, evaluate model performance, and lead engineering teams.",
     "topSkills": [
-      "System Design",
-      "AI Product Engineering",
-      "Engineering Leadership",
-      "Generative AI",
+      "Applied AI",
+      "Technical Leadership",
+      "AI Agents & MCP",
       "LLM Evaluation",
-      "Vector Databases"
+      "Retrieval-Augmented Generation (RAG)",
+      "Distributed Systems",
+      "Full-Stack Engineering",
+      "AWS"
     ]
   },
   "languages": [
@@ -366,35 +369,35 @@
   ],
   "meta": {
     "resumeUrl": "assets/DiegoSalazar-Resume.pdf",
-    "description": "Software engineer and former VP of Engineering in New York. Approximately 20 years building AI products, full-stack platforms, and effective engineering teams.",
-    "technologySummary": "TypeScript, JavaScript, Python, Ruby, Java, SQL, Bash, Swift, React, Vue, Node.js, Ruby on Rails, Office.js, HTML/CSS, PostgreSQL, MySQL, MariaDB, Redis, AWS (Lambda, ECS, API Gateway, S3, CloudFront, Aurora), Terraform, CDK, Jenkins, GitHub Actions, GitLab.",
+    "description": "New York software engineer and former VP of Engineering with 20 years in software. I build AI products, design distributed systems, and lead engineering teams.",
+    "technologySummary": "TypeScript, JavaScript, Python, Ruby, Java, SQL, Bash, Swift, React, Vue, Node.js, Ruby on Rails, Office.js, HTML/CSS, PostgreSQL, MySQL, MariaDB, Redis, AWS (Lambda, ECS, API Gateway, S3, CloudFront, Aurora, Bedrock), Terraform, CDK, Jenkins, GitHub Actions, GitLab, Claude Agent SDK, OpenAI Agents SDK, Vercel AI SDK.",
     "credits": [
       {
         "name": "Profile photo by Andrew Soria",
         "url": "https://www.andrewsoria.com/"
       }
     ],
-    "title": "Diego E. Salazar | Staff / Principal Software Engineer"
+    "title": "Diego E. Salazar | Staff / Principal Software Engineer | Applied AI"
   },
   "impact": [
-    {
-      "value": "90+ → <30 min",
-      "label": "Sales-matching processing time",
-      "context": "Sony Music"
-    },
     {
       "value": ">20%",
       "label": "Lower team AWS costs",
       "context": "Sony Music"
     },
     {
+      "value": "<10 sec",
+      "label": "Document analysis on select AI features",
+      "context": "Bloomberg Law"
+    },
+    {
       "value": ">0.95",
-      "label": "ML classification & extraction F-scores",
+      "label": "Classification and extraction F-scores",
       "context": "Bloomberg Law"
     },
     {
       "value": "3 to 20",
-      "label": "Engineering organization growth",
+      "label": "Engineering team growth",
       "context": "Kipu Health"
     }
   ]
