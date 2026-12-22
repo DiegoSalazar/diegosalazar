@@ -1,16 +1,18 @@
 {
   "basics": {
     "name": "Diego E. Salazar",
-    "label": "Staff / Principal Software Engineer · Applied AI & LLMs · Technical Leadership · Former VP of Engineering",
+    "label": "Staff AI Engineer · AI Agents & Tool Integrations · Technical Leadership · Former VP of Engineering",
     "image": "assets/images/Diego Salazar - Headshot small.jpeg",
     "email": "me@diegosalazar.co",
     "phone": "4046923919",
     "url": "https://diegosalazar.co",
-    "tagline": "I build AI products, design distributed systems, and lead engineering teams.",
+    "tagline": "I’m a full-stack engineer and former VP of Engineering with 20 years in technology. I build AI products, design distributed systems, and lead engineering teams.",
     "summary": [
-      "In 20 years of software engineering, I’ve held roles from founding engineer to VP of Engineering. I still write production code and lead architecture reviews.",
-      "At Sony Music, I built MCP servers and worked with four teams to share AI tools and workflows. At Bloomberg Law, I led the delivery of AI features that helped lawyers review and redline contracts in Word. At Kipu Health, I grew engineering from 3 to 20 people as our software reached more than 1,000 treatment facilities.",
-      "I’m especially interested in AI agents, LLM infrastructure, and developer productivity. I’m building AiSyncing, an open-source tool that lets me switch computers without losing my AI agents’ memory or configuration."
+      "At Sony Music, I built Model Context Protocol (MCP) servers and worked with four teams to create a marketplace for sharing AI skills and workflows. I also cut sales matching time from over 90 minutes to under 30 and helped reduce AWS costs by more than 20%.",
+      "At Bloomberg Law, I led delivery of about six AI features for legal document analysis across the web, Word, and Outlook. Select features completed analysis in under 10 seconds. We maintained F-scores above 0.95 for classification and extraction.",
+      "As VP of Engineering at Kipu Health, I grew the team from 3 to 20 as our software reached more than 1,000 treatment facilities. I designed an API that exchanged over 100,000 clinical records per minute.",
+      "My work spans agentic engineering, applied AI, full-stack product engineering, and tool integrations. I work with TypeScript, Python, React, and AWS, with a focus on multi-agent orchestration, retrieval-augmented generation (RAG), and LLM evaluation.",
+      "I built AiSyncing, an open-source tool that syncs AI agent memory, context, and configuration across two laptops and three agent harnesses. It saves me 2 to 5 minutes each time I switch."
     ],
     "location": {
       "city": "New York",
@@ -70,7 +72,7 @@
       }
     ],
     "phoneDisplay": "404-692-3919",
-    "availability": "Open to Staff and Principal roles in NYC or remotely"
+    "availability": "I’m open to Staff and Principal engineering roles in NYC or remotely."
   },
   "work": [
     {
@@ -83,11 +85,12 @@
       "location": "New York, NY",
       "summary": "I built AI tools for engineers and set engineering standards for a team of five.",
       "highlights": [
-        "Built Model Context Protocol (MCP) servers that gave frontend teams a single interface to data and services across multiple systems.",
+        "Built Model Context Protocol (MCP) servers that gave frontend teams a single interface to data and services across multiple systems. Teams increased AI feature delivery by more than 20 points per sprint.",
         "Worked with four teams to build an internal marketplace for sharing AI skills and workflows, doubling cross-team feature development.",
         "Used Claude to consolidate 12 microservice codebases into a monorepo. Average pull request merge time fell from 1.5 days to under a day.",
         "Cut sales matching time from over 90 minutes to under 30 and reduced team AWS costs by more than 20%.",
-        "Led design reviews and co-developed a GitHub analytics tool to measure delivery across 20 repositories."
+        "Led design reviews for five engineers. Regrouped services to preserve transaction guarantees and improve developer velocity by about 20%.",
+        "Co-developed a GitHub analytics tool to measure feature delivery across 20 repositories."
       ],
       "stack": "TypeScript, Python, React, MCP, AWS ECS, Lambda, Aurora MySQL, Terraform, Jenkins, GitHub Actions"
     },
@@ -115,7 +118,8 @@
       "startDate": "January 2019",
       "endDate": "January 2022",
       "dateRange": "January 2019 – January 2022",
-      "summary": "Mentored more than 50 web development students, helping them break down coding problems and debug their applications."
+      "summary": "Mentored more than 50 web development students, helping them break down coding problems and debug their applications.",
+      "location": "Remote"
     },
     {
       "name": "Kipu Health",
@@ -141,7 +145,7 @@
       "startDate": "October 2011",
       "endDate": "August 2013",
       "dateRange": "October 2011 – August 2013",
-      "location": "Miami-Fort Lauderdale Area",
+      "location": "Miami, FL",
       "highlights": [
         "Built a fault-tolerant sales platform that processed millions of dollars in transactions each week.",
         "Led full-stack development of customer-facing features and internal applications. Designed asynchronous messaging for reliable delivery between services."
@@ -154,7 +158,7 @@
       "startDate": "October 2010",
       "endDate": "October 2011",
       "dateRange": "October 2010 – October 2011",
-      "location": "Miami-Fort Lauderdale Area",
+      "location": "Miami, FL",
       "highlights": [
         "Designed and built a self-storage search and booking platform that attracted its first 100 clients."
       ]
@@ -166,7 +170,7 @@
       "startDate": "January 2009",
       "endDate": "March 2011",
       "dateRange": "January 2009 – March 2011",
-      "location": "Miami-Fort Lauderdale Area",
+      "location": "Miami, FL",
       "highlights": [
         "Delivered web applications for more than 25 businesses.",
         "Built an open-source content management system with Ruby on Rails and MySQL that cut project delivery time from 3–5 months to 2–4 weeks."
@@ -243,7 +247,7 @@
   "projects": [
     {
       "name": "AiSyncing",
-      "summary": "I built this open-source tool to sync AI agent memory, context, and configuration across two laptops and three agent harnesses. It saves me 2 to 5 minutes each time I switch.",
+      "summary": "I created AiSyncing in 2026 to carry AI agent memory, context, and configuration between two laptops and three agent harnesses. It saves me 2 to 5 minutes per handoff.",
       "githubUrl": "https://github.com/DiegoSalazar/AiSyncing"
     },
     {
@@ -295,14 +299,14 @@
   "skills": {
     "summary": "I build AI products and distributed systems, evaluate model performance, and lead engineering teams.",
     "topSkills": [
+      "Agentic Engineering",
       "Applied AI",
+      "Full-Stack Product Engineering",
+      "Tool Integrations",
       "Technical Leadership",
-      "AI Agents & MCP",
       "LLM Evaluation",
       "Retrieval-Augmented Generation (RAG)",
-      "Distributed Systems",
-      "Full-Stack Engineering",
-      "AWS"
+      "Distributed Systems"
     ]
   },
   "languages": [
@@ -369,15 +373,15 @@
   ],
   "meta": {
     "resumeUrl": "assets/DiegoSalazar-Resume.pdf",
-    "description": "New York software engineer and former VP of Engineering with 20 years in software. I build AI products, design distributed systems, and lead engineering teams.",
-    "technologySummary": "TypeScript, JavaScript, Python, Ruby, Java, SQL, Bash, Swift, React, Vue, Node.js, Ruby on Rails, Office.js, HTML/CSS, PostgreSQL, MySQL, MariaDB, Redis, AWS (Lambda, ECS, API Gateway, S3, CloudFront, Aurora, Bedrock), Terraform, CDK, Jenkins, GitHub Actions, GitLab, Claude Agent SDK, OpenAI Agents SDK, Vercel AI SDK.",
+    "description": "I’m a full-stack engineer and former VP of Engineering with 20 years in technology. I build AI products, design distributed systems, and lead engineering teams.",
+    "technologySummary": "TypeScript, Python, Ruby, Bash, SQL, Java, Swift, React, Node.js, Vue, Ruby on Rails, Office.js, OpenAPI, JSON APIs, AWS (Lambda, ECS, API Gateway, S3, CloudFront, Aurora, Bedrock), Terraform, Jenkins, GitHub Actions, GitLab, PostgreSQL, Redis, MCP, function calling, sandboxing, Claude Agent SDK, OpenAI Agents SDK, Vercel AI SDK, embeddings, vector databases, classification, and information extraction.",
     "credits": [
       {
         "name": "Profile photo by Andrew Soria",
         "url": "https://www.andrewsoria.com/"
       }
     ],
-    "title": "Diego E. Salazar | Staff / Principal Software Engineer | Applied AI"
+    "title": "Diego E. Salazar | Staff AI Engineer"
   },
   "impact": [
     {
